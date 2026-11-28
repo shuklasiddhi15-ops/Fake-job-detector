@@ -31,7 +31,7 @@ class Job(BaseModel):
 # Home page
 @app.get("/")
 def home():
-    return FileResponse("index.html")
+    return FileResponse("templates/index.html")
 
 
 # Prediction API
